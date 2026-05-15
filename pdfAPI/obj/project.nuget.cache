@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "dgSpecHash": "vipi7QcoyWE=",
+  "success": true,
+  "projectFilePath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+  "expectedPackageFiles": [
+    "/home/tk/.nuget/packages/microsoft.aspnetcore.openapi/10.0.6/microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.ambientmetadata.application/10.0.0/microsoft.extensions.ambientmetadata.application.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.apidescription.server/10.0.0/microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.compliance.abstractions/10.0.0/microsoft.extensions.compliance.abstractions.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.dependencyinjection.autoactivation/10.0.0/microsoft.extensions.dependencyinjection.autoactivation.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.diagnostics.exceptionsummarization/10.0.0/microsoft.extensions.diagnostics.exceptionsummarization.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.http.diagnostics/10.0.0/microsoft.extensions.http.diagnostics.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.http.resilience/10.0.0/microsoft.extensions.http.resilience.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.resilience/10.0.0/microsoft.extensions.resilience.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.servicediscovery/10.0.0/microsoft.extensions.servicediscovery.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.servicediscovery.abstractions/10.0.0/microsoft.extensions.servicediscovery.abstractions.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.telemetry/10.0.0/microsoft.extensions.telemetry.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.extensions.telemetry.abstractions/10.0.0/microsoft.extensions.telemetry.abstractions.10.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.openapi/2.4.1/microsoft.openapi.2.4.1.nupkg.sha512",
+    "/home/tk/.nuget/packages/microsoft.win32.systemevents/6.0.0/microsoft.win32.systemevents.6.0.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry/1.13.1/opentelemetry.1.13.1.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry.api/1.13.1/opentelemetry.api.1.13.1.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry.api.providerbuilderextensions/1.13.1/opentelemetry.api.providerbuilderextensions.1.13.1.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry.exporter.opentelemetryprotocol/1.13.1/opentelemetry.exporter.opentelemetryprotocol.1.13.1.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry.extensions.hosting/1.13.1/opentelemetry.extensions.hosting.1.13.1.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry.instrumentation.aspnetcore/1.13.0/opentelemetry.instrumentation.aspnetcore.1.13.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry.instrumentation.http/1.13.0/opentelemetry.instrumentation.http.1.13.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/opentelemetry.instrumentation.runtime/1.13.0/opentelemetry.instrumentation.runtime.1.13.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/polly.core/8.4.2/polly.core.8.4.2.nupkg.sha512",
+    "/home/tk/.nuget/packages/polly.extensions/8.4.2/polly.extensions.8.4.2.nupkg.sha512",
+    "/home/tk/.nuget/packages/polly.ratelimiting/8.4.2/polly.ratelimiting.8.4.2.nupkg.sha512",
+    "/home/tk/.nuget/packages/qrcoder/1.8.0/qrcoder.1.8.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/questpdf/2026.5.0/questpdf.2026.5.0.nupkg.sha512",
+    "/home/tk/.nuget/packages/skiasharp/3.119.2/skiasharp.3.119.2.nupkg.sha512",
+    "/home/tk/.nuget/packages/skiasharp.nativeassets.macos/3.119.2/skiasharp.nativeassets.macos.3.119.2.nupkg.sha512",
+    "/home/tk/.nuget/packages/skiasharp.nativeassets.win32/3.119.2/skiasharp.nativeassets.win32.3.119.2.nupkg.sha512",
+    "/home/tk/.nuget/packages/swashbuckle.aspnetcore/10.1.7/swashbuckle.aspnetcore.10.1.7.nupkg.sha512",
+    "/home/tk/.nuget/packages/swashbuckle.aspnetcore.swagger/10.1.7/swashbuckle.aspnetcore.swagger.10.1.7.nupkg.sha512",
+    "/home/tk/.nuget/packages/swashbuckle.aspnetcore.swaggergen/10.1.7/swashbuckle.aspnetcore.swaggergen.10.1.7.nupkg.sha512",
+    "/home/tk/.nuget/packages/swashbuckle.aspnetcore.swaggerui/10.1.7/swashbuckle.aspnetcore.swaggerui.10.1.7.nupkg.sha512",
+    "/home/tk/.nuget/packages/system.drawing.common/6.0.0/system.drawing.common.6.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Api' 1.13.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j",
+      "projectPath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "libraryId": "OpenTelemetry.Api",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Exporter.OpenTelemetryProtocol' 1.13.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-4625-4j76-fww9",
+      "projectPath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "libraryId": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Exporter.OpenTelemetryProtocol' 1.13.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-mr8r-92fq-pj8p",
+      "projectPath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "libraryId": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Exporter.OpenTelemetryProtocol' 1.13.1 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-q834-8qmm-v933",
+      "projectPath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/tk/Documents/net10/pdfAPI/pdfAPI.csproj",
+      "libraryId": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

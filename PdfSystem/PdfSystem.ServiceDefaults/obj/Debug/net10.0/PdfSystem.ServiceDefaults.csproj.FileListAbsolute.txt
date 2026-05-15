@@ -1,0 +1,12 @@
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/bin/Debug/net10.0/PdfSystem.ServiceDefaults.deps.json
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/bin/Debug/net10.0/PdfSystem.ServiceDefaults.dll
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/bin/Debug/net10.0/PdfSystem.ServiceDefaults.pdb
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/PdfSystem.ServiceDefaults.csproj.AssemblyReference.cache
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/PdfSystem.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/PdfSystem.ServiceDefaults.AssemblyInfoInputs.cache
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/PdfSystem.ServiceDefaults.AssemblyInfo.cs
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/PdfSystem.ServiceDefaults.csproj.CoreCompileInputs.cache
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/PdfSystem.ServiceDefaults.dll
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/refint/PdfSystem.ServiceDefaults.dll
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/PdfSystem.ServiceDefaults.pdb
+/home/tk/Documents/net10/PdfSystem/PdfSystem.ServiceDefaults/obj/Debug/net10.0/ref/PdfSystem.ServiceDefaults.dll

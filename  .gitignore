@@ -1,0 +1,53 @@
+# Build
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# Node
+node_modules/
+
+# Aspire
+**/AppHost/obj/
+**/AppHost/bin/
+
+# Test Results
+TestResults/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Publish
+publish/
+
+# Secrets
+secrets.json
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml

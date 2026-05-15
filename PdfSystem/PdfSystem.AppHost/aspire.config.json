@@ -1,0 +1,23 @@
+{
+  "appHost": {
+    "path": "PdfSystem.AppHost.csproj",
+    "language": "csharp"
+  },
+  "profiles": {
+    "https": {
+      "applicationUrl": "https://localhost:17286;http://localhost:15057",
+      "environmentVariables": {
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "https://localhost:21255",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "https://localhost:22094"
+      }
+    },
+    "http": {
+      "applicationUrl": "http://localhost:15057",
+      "environmentVariables": {
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "http://localhost:19046",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "http://localhost:20219",
+        "ASPIRE_ALLOW_UNSECURED_TRANSPORT": "true"
+      }
+    }
+  }
+}

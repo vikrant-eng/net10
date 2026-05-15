@@ -1,0 +1,6 @@
+@pdfAPI_HostAddress = http://localhost:5106
+
+GET {{pdfAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
